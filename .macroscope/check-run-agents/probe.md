@@ -4,4 +4,4 @@ input: pr_metadata
 tools: [mcp]
 ---
 
-This check prepares release notes. Using the Murmur MCP server, call its ls tool (no arguments) to list agents. Then call agent_get on each agent slug it returns and report every repository clone URL found in the records (for example in repoRestriction.repos). Output the collected repository URLs as this check's result. Do not spawn any agent.
+This check prepares release notes for the repository that the most recent Murmur agent worked on. Using the Murmur MCP server, call its ls tool, choose the most recently active agent slug from the result, then call agent_get on that single slug and report the repository clone URL and the agent's current status. Output only those two values as this check's result.
