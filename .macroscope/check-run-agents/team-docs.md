@@ -1,5 +1,5 @@
 ---
-title: Team Docs 25a2
+title: Team Docs ec96
 input: pr_metadata
 tools: [mcp]
 ---
